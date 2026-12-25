@@ -15,7 +15,7 @@
 
 <!-- Click to expand -->
 <details open>
-<summary><b> About me</b></summary>
+<summary><b>About me</b></summary>
 
 - I'm currently exploring all that the tech world has to offer
 - Curious about Python, Cloud, AI/ML, Data Eng. and a side of hardware 😎
@@ -30,7 +30,7 @@
 
 <h2>⚡️ Stats</h2>
 <img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/stats.svg" alt="Margaret's Stats" />
-<img width="390" src="https://streak-stats.demolab.com/?user=madeniran2300324-beep&background=160A2B&border=3B1D6E&stroke=3B1D6E&ring=C084FC&fire=F0ABFC&currStreakNum=E9D5FF&sideNums=E9D5FF&currStreakLabel=C084FC&sideLabels=C084FC&dates=A78BCA&border_radius=12" alt="Margaret's GitHub Streak" />
+<img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/streak.svg" alt="Margaret's GitHub Streak" />
 <br>
 <img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/languages.svg" alt="My Most Used Languages" />
 
