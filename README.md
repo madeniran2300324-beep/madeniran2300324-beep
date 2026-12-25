@@ -29,12 +29,14 @@
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
 
 <h2>⚡️ Stats</h2>
-<img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/stats.svg" alt="Margaret's Stats" />
-<img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/streak.svg" alt="Margaret's GitHub Streak" />
-<br>
-<img width="390" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/languages.svg" alt="My Most Used Languages" />
 
-<h2>🌸 My contribution garden</h2>
+<img width="450" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/stats.svg" alt="Margaret's Stats" />
+<br><br>
+<img width="450" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/streak.svg" alt="Margaret's GitHub Streak" />
+<br><br>
+<img width="450" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/languages.svg" alt="My Most Used Languages" />
+
+<h2>My contribution garden🌸</h2>
 <img width="100%" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/flowers.svg" alt="Contribution graph made of purple flowers" />
 
 <hr>
