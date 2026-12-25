@@ -10,7 +10,7 @@ from pathlib import Path
 HIDE_LANGS = {"CSS"}
 BG, BORDER, TEXT, MUTED, ACCENT = "#160a2b", "#3b1d6e", "#e9d5ff", "#a78bca", "#c084fc"
 PETALS = ["#7c3aed", "#9d4edd", "#c084fc", "#f0abfc"]
-LANG_COLORS = ["#f0abfc", "#c084fc", "#a855f7", "#8b5cf6", "#7c3aed", "#6d28d9", "#ddd6fe", "#818cf8"]
+LANG_COLORS = ["#a855f7", "#2dd4bf", "#fbbf24", "#f472b6", "#38bdf8", "#a3e635", "#fb923c", "#e9d5ff"]
 LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2,
           "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
 
@@ -23,7 +23,7 @@ query($login: String!) {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { date weekday contributionLevel } }
+        weeks { contributionDays { date weekday contributionCount contributionLevel } }
       }
     }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
@@ -128,6 +128,27 @@ def stats_card(user):
     return card(390, 200, "Margaret's GitHub stats", body)
 
 
+def streak_card(user):
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
+    counts = [day["contributionCount"] for week in weeks for day in week["contributionDays"]]
+    longest = run = 0
+    for count in counts:
+        run = run + 1 if count else 0
+        longest = max(longest, run)
+    if counts and not counts[-1]:  # today isn't over, so it doesn't break the streak
+        counts = counts[:-1]
+    current = 0
+    while current < len(counts) and counts[-1 - current]:
+        current += 1
+    body = ""
+    for x, value, label in ((70, sum(1 for c in counts if c), "Active days"),
+                            (195, current, "Current streak"), (320, longest, "Longest streak")):
+        body += text(x, 112, value, 30, TEXT, 'text-anchor="middle" font-weight="700"')
+        body += text(x, 142, label, 12, ACCENT, 'text-anchor="middle"')
+    body += text(195, 180, "In the last year", 11, MUTED, 'text-anchor="middle"')
+    return card(390, 200, "GitHub streak", body)
+
+
 def languages_card(user):
     sizes = {}
     for repo in user["repositories"]["nodes"]:
@@ -156,5 +177,6 @@ if __name__ == "__main__":
     data = fetch(os.environ["USERNAME"], os.environ["GITHUB_TOKEN"])
     out = Path("assets")
     out.mkdir(exist_ok=True)
-    for name, draw in (("flowers", flower_graph), ("stats", stats_card), ("languages", languages_card)):
+    for name, draw in (("flowers", flower_graph), ("stats", stats_card), ("streak", streak_card),
+                       ("languages", languages_card)):
         (out / f"{name}.svg").write_text(draw(data), encoding="utf-8")
