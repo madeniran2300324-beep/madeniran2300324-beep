@@ -28,7 +28,7 @@
 <h2>Languages and Tools</h2>
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
 
-<h2>⚡️ Stats</h2>
+<h2>Stats</h2>
 
 <img width="450" src="https://raw.githubusercontent.com/madeniran2300324-beep/madeniran2300324-beep/main/assets/stats.svg" alt="Margaret's Stats" />
 <br><br>
